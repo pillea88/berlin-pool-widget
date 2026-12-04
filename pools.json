@@ -1,5 +1,5 @@
 {
-  "updated_berlin": "13:12 Uhr",
+  "updated_berlin": "14:31 Uhr",
   "weekday": "Freitag",
   "pools": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "name": "Schwimmhalle Zingster Str.",
-      "temp": "Sch: 27,1°C, Nic: 26,8°C",
+      "temp": "Sch: 27,2°C, Nic: 27,0°C",
       "hours": "06:30 - 08:00 (öffentl.)",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-zingster-strasse/"
     }
