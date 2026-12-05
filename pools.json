@@ -1,16 +1,16 @@
 {
-  "updated_berlin": "20:59 Uhr",
+  "updated_berlin": "21:55 Uhr",
   "weekday": "Samstag",
   "pools": [
     {
       "name": "Stadtbad Mitte",
-      "temp": "Sch: 26,3°C",
+      "temp": "Sch: 26,2°C",
       "hours": "14:00 - 21:00 (öffentl.), 14:00 - 21:00 (öffentl.)",
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-mitte-james-simon/"
     },
     {
       "name": "Schwimmhalle Zingster Str.",
-      "temp": "Sch: 26,8°C, Nic: 27,4°C",
+      "temp": "Sch: 26,9°C, Nic: 27,4°C",
       "hours": "Geschlossen",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-zingster-strasse/"
     }
