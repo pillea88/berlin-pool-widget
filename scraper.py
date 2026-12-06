@@ -6,8 +6,8 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 POOLS = {
-    "Stadtbad Mitte": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-mitte-james-simon/",
-    "Schwimmhalle Zingster Str.": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-zingster-strasse/"
+    "Kombibad Gropiusstadt Hallenbad": "https://www.berlinerbaeder.de/baeder/detail/kombibad-gropiusstadt-hallenbad/",
+    "Schwimm- und Sprunghalle im Europasportpark (SSE)": "https://www.berlinerbaeder.de/baeder/detail/schwimm-und-sprunghalle-im-europasportpark-sse/"
 }
 
 WEEKDAYS_DE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
