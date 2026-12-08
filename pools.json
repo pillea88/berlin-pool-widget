@@ -1,17 +1,17 @@
 {
-  "updated_berlin": "23:02 Uhr",
-  "weekday": "Dienstag",
+  "updated_berlin": "00:07 Uhr",
+  "weekday": "Mittwoch",
   "pools": [
     {
       "name": "Kombibad Gropiusstadt Hallenbad",
       "temp": "Spr: 28,2°C",
-      "hours": "06:30 - 08:15 (öffentl.), 08:00 - 16:00 (öffentl.)",
+      "hours": "06:30 - 08:15 (öffentl.), 06:30 - 20:00 (öffentl.), 08:00 - 16:00 (öffentl.)",
       "url": "https://www.berlinerbaeder.de/baeder/detail/kombibad-gropiusstadt-hallenbad/"
     },
     {
       "name": "Schwimm- und Sprunghalle im Europasportpark (SSE)",
       "temp": "Keine Temp.",
-      "hours": "06:30 - 22:30 (öffentl.), 06:30 - 22:30 (öffentl.), 10:00 - 18:00 (öffentl.), 10:00 - 17:30 (öffentl.)",
+      "hours": "06:30 - 20:00 (öffentl.), 06:30 - 20:00 (öffentl.), 10:00 - 18:00 (öffentl.), 10:00 - 17:30 (öffentl.)",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimm-und-sprunghalle-im-europasportpark-sse/"
     }
   ]
